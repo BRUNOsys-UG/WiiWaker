@@ -1,0 +1,20 @@
+WiiWaker — BRUNOsys
+Original project concept and development: Benedikt Hübschen (BRUNOsys).
+Derived from the GPL-3.0-only SwitchWaker project by Benedikt Hübschen:
+https://github.com/BRUNOsys-UG/SwitchWaker
+The inherited networking, UI, build and release modules were adapted for WiiWaker.
+The Wii Bluetooth protocol implementation is new; no Switch HID descriptors or
+command templates, Nintendo firmware, or external Bluetooth host stack are included.
+
+Protocol references (wire formats and observed behavior):
+- WiiBrew, Wii Remote: https://wiibrew.org/wiki/Wiimote
+- WiiBrew discussion, “How power button works”:
+  https://wiibrew.org/wiki/Talk:Wiimote#How_power_button_works
+- xwiimote, device interoperability notes: https://github.com/xwiimote/xwiimote/blob/master/doc/DEV_REMOTE
+- Espressif ESP-IDF, Controller & HCI: https://docs.espressif.com/projects/esp-idf/en/v6.1.1/esp32/api-reference/bluetooth/controller_vhci.html
+
+The new implementation uses documented protocol constants and independently
+constructed records and reports. The above projects are not bundled.
+Project license: GPL-3.0-only, see LICENSE.
+SDK dependencies: see THIRD_PARTY_NOTICES.txt and dependencies.lock.
+Independent project; not affiliated with or endorsed by Nintendo.
